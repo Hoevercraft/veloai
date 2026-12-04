@@ -2,3 +2,10 @@ node_modules/
 package-lock.json
 tests/e2e/screenshots/
 .DS_Store
+
+# Secrets und lokale Claude-Dateien
+.env
+.env.*
+!.env.example
+CLAUDE.local.md
+.claude/settings.local.json
