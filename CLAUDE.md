@@ -85,3 +85,15 @@ Die Richtung fließt mit 12 % Gewicht in die Bewertung ein, die Route bleibt son
 brouter.de (Routing), overpass-api.de / overpass.kumi.systems (Wegpunkt-Kandidaten),
 photon.komoot.io (Ortssuche), nominatim.openstreetmap.org (Koordinate → Name),
 tile.openstreetmap.org / opentopomap.org (Karten). Öffentliche Server schonen: max. 3 parallele Anfragen.
+
+## Git-Konventionen
+
+- Commit-Nachrichten auf Deutsch, kurz, mit neuer Version in Klammern:
+  `Rennrad: unbefestigte Wege sperren statt verteuern (0.4.0)`.
+- Pro Änderung ein Branch mit sprechendem deutschem Namen (z. B. `durchgehende-strassen`), Merge per Pull Request.
+
+## Secrets
+
+Tokens, API-Keys, Passwörter und `.env`-Dateien werden **nie** committet. Ein globaler
+gitleaks-pre-commit-Hook blockiert sie. Den Hook **nie** mit `--no-verify` umgehen –
+bei einem Fehlalarm Jan fragen.
